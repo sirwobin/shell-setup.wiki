@@ -1,5 +1,6 @@
-| !command | !description |
-| <pre>:Gstatus</pre> |Show all outstanding edits. Use - to stage/clear edits. ^N next change & ^P previous change, Enter to edit file, C to commit |
+command | description
+---|:---
+`:Gstatus` | Show all outstanding edits. Use - to stage/clear edits. ^N next change & ^P previous change, Enter to edit file, C to commit
 | <pre>:Gcommit</pre> |Commit changes |
 | <pre>:Gvdiff</pre> |Vertical split window diff of current buffer vs last check in|
 | <pre>:Gbrowse</pre> |Open the file currently in the buffer's git location in a web browser |
