@@ -1,12 +1,12 @@
 command | description
 ---|:---
 `:Gstatus` | Show all outstanding edits. Use - to stage/clear edits. ^N next change & ^P previous change, Enter to edit file, C to commit
-| <pre>:Gcommit</pre> |Commit changes |
-| <pre>:Gvdiff</pre> |Vertical split window diff of current buffer vs last check in|
-| <pre>:Gbrowse</pre> |Open the file currently in the buffer's git location in a web browser |
-| <pre>:Gmove</pre> |git mv the current file |
-| <pre>:Gremove</pre> |git rm the current file and close the buffer |
-| <pre>:Glog</pre> |Load previous versions of a file into the quickfix list for navigation |
+`:Gcommit` | Commit changes
+`:Gvdiff` | Vertical split window diff of current buffer vs last check in
+`:Gbrowse` | Open the file currently in the buffer's git location in a web browser
+`:Gmove` | git mv the current file
+`:Gremove` | git rm the current file and close the buffer
+`:Glog` | Load previous versions of a file into the quickfix list for navigation
 
 ## :Gstatus keys
 * ^N & ^P next and previous changes
