@@ -1,6 +1,6 @@
 command | description
 ---|:---
-`:[range]Eval` | Evaluation all code in the given range in NREPL
+<pre>:[range]Eval</pre> | Evaluation all code in the given range in NREPL
 `[^D` | Go to the definition of the symbol under the cursor
 `[d` | Lookup/explain symbol under cursor
 `K` | Doc version of <nowiki>[d</nowiki>
