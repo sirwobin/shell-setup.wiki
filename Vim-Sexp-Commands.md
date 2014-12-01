@@ -17,6 +17,8 @@ command | description | effect
 `dsf` | Delete splice form (into its parent) | `(b [a] c)` &#x2192; `(b a c)`
 `<LocalLeader>w` | Wrap current element with round brackets and edit at beginning of form | ...a... &#x2192; ...( a)...
 `<LocalLeader>W` | Wrap current element with round brackets and edit at end of form | ...a... &#x2192; ...(a )...
+`<LocalLeader>e[` | Wrap current element with square brackets and edit at beginning of form | ...a... &#x2192; ...[ a]...
+`<LocalLeader>e{` | Wrap current element with curly brackets and edit at beginning of form | ...a... &#x2192; ...{ a}...
 ||
 + | Move one form forward |
 - | Move one form backward |
@@ -28,3 +30,12 @@ E | Move one element backward to the end of the previous element |
 ) | Move forward to the first ) |
 [[ | Move to the start of the top level form |
 ]] | Move to the end of the top level form |
+||
+=- | Reformat the top level form |
+
+in command range |range definition
+:---|:---
+_af or _if | a form or inside form
+_aF or _iF | a top level form or inside a top level form
+_as or _is | a string or inside a string
+_ae or _ie | an element or inside an element
