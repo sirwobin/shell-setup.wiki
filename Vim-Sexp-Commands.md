@@ -13,3 +13,4 @@ command | description | effect
 `<I`| Insert at beginning of form |
 `>I`| Insert at end of form |
 ||
+`dsf` | Splice current form into parent | `(b [a] c)` &#x2192; `(b a c)`
