@@ -1,3 +1,5 @@
+Where relevant, assume the cursor is always on the 'a' element.  If not relevant then the cursor can be anywhere in the form being edited.  I'm using tpope's [mappings for regular people](https://github.com/tpope/vim-sexp-mappings-for-regular-people) and those commands are included here.
+
 command | description | effect
 ---|:---|---
 `>)` | Slurp at end of form | `...c) d` &#x2192; `...c d)`
@@ -12,5 +14,17 @@ command | description | effect
 ||
 `<I`| Insert at beginning of form |
 `>I`| Insert at end of form |
+`dsf` | Delete splice form (into its parent) | `(b [a] c)` &#x2192; `(b a c)`
+`<LocalLeader>w` | Wrap current element with round brackets and edit at beginning of form | ...a... &#x2192; ...( a)...
+`<LocalLeader>W` | Wrap current element with round brackets and edit at end of form | ...a... &#x2192; ...(a )...
 ||
-`dsf` | Splice current form into parent | `(b [a] c)` &#x2192; `(b a c)`
++ | Move one form forward |
+- | Move one form backward |
+W | Move one element forward to the beginning of the next element |
+B | Move one element backward to the beginning of the previous element |
+gE | Move one element forward to the end of the next element |
+E | Move one element backward to the end of the previous element |
+( | Move backward to the first ( |
+) | Move forward to the first ) |
+[[ | Move to the start of the top level form |
+]] | Move to the end of the top level form |
