@@ -1,6 +1,6 @@
 Where relevant, assume the cursor is always on the 'a' element.  If not relevant then the cursor can be anywhere in the form being edited.  I'm using tpope's [mappings for regular people](https://github.com/tpope/vim-sexp-mappings-for-regular-people) and those commands are included here.
 
-command | description | effect_______________________
+command | description | ___________effect____________
 ---:|:---|:---:
 `>)` | Slurp at end of form | `...c) d` &#x2192; `...c d)`
 `<(` | Slurp at beginning of form | `a (b...` &#x2192; `(a b`
