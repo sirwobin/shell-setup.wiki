@@ -39,3 +39,5 @@ _af or _if | a form or inside form
 _aF or _iF | a top level form or inside a top level form
 _as or _is | a string or inside a string
 _ae or _ie | an element or inside an element
+
+Those with with d, y, c and probably others.  As in daf will Delete A Form.  Amazeballs.
