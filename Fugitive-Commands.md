@@ -10,7 +10,7 @@ command | description
 
 ## :Gstatus keys
 * ^N & ^P next and previous changes
-* - add or reset all changes in a file
+* '-' add or reset all changes in a file
 * Enter edit file under cursor
 * C commit changes
 
