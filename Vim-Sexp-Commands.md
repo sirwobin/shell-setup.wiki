@@ -19,19 +19,13 @@ command | description | ___________effect____________
 `<LocalLeader>W` | Wrap current element with round brackets and edit at end of form | ...a... &#x2192; ...(a )...
 `<LocalLeader>e[` | Wrap current element with square brackets and edit at beginning of form | ...a... &#x2192; ...[ a]...
 `<LocalLeader>e{` | Wrap current element with curly brackets and edit at beginning of form | ...a... &#x2192; ...{ a}...
-||
-+ | Move one form forward |
-- | Move one form backward |
-W | Move one element forward to the beginning of the next element |
-B | Move one element backward to the beginning of the previous element |
-gE | Move one element forward to the end of the next element |
-E | Move one element backward to the end of the previous element |
-( | Move backward to the first ( |
-) | Move forward to the first ) |
-[[ | Move to the start of the top level form |
-]] | Move to the end of the top level form |
-||
-=- | Reformat the top level form |
+`+` | Move one form forward |
+`-` | Move one form backward |
+`(` | Move backward to the first ( |
+`)` | Move forward to the first ) |
+`[[` | Move to the start of the top level form |
+`]]` | Move to the end of the top level form |
+`=-` | Reformat the top level form |
 
 in command range |range definition
 :---|:---
